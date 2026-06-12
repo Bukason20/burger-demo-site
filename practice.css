@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+p:nth-of-type(1) {
+  background-color: yellow;
+  width: 300px;
+  height: 400px;
+  /* margin-top: 50px;
+  margin-left: 50px;
+  margin-bottom: 50px;
+  margin-right: 50px; */
+  /* margin: 50px 50px 50px 50px; */
+  margin: 50px;
+  /* margin: 50px 30px; */
+
+  /* padding-top: 100px;
+  padding-right: 50px;
+  padding-bottom: 50px;
+  padding-left: 50px; */
+
+  /* padding: 100px 50px 50px 50px; */
+  padding: 50px;
+  /* text-align: right; */
+
+  /* border-width: 30px;
+  border-style: solid;
+  border-color: red; */
+
+  border: 10px solid gray;
+  border-top: 10px solid green;
+  border-right: 10px solid orange;
+  border-bottom: 10px ridge black;
+  border-left: 10px double red;
+  /* display: inline-block; */
+  box-sizing: content-box;
+}
+
+p:nth-of-type(2) {
+  background-color: red;
+  width: 300px;
+  height: 400px;
+  margin: 50px;
+  padding: 50px;
+  border-top: 10px solid green;
+  border-right: 10px solid orange;
+  border-bottom: 10px ridge black;
+  border-left: 10px double yellow;
+  /* display: inline-block; */
+  box-sizing: border-box;
+  /* overflow: visible;
+  overflow-x: ;
+  overflow-y: ; */
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  background-color: purple;
+  height: 200px;
+  margin-bottom: 3rem;
+}
+
+.container > div {
+  height: 100px;
+  width: 100px;
+  background-color: black;
+  /* margin-left: 2rem; */
+  margin: 0;
+}
+.container > div:nth-of-type(1) {
+  background-color: green;
+}
+
+.container > div:nth-of-type(2) {
+  background-color: red;
+  height: 120px;
+}
+
+.container > div:nth-of-type(3) {
+  background-color: orange;
+  height: 140px;
+}
+
+.container > div:nth-of-type(4) {
+  background-color: blue;
+  height: 160px;
+}
+
+.container > div:nth-of-type(5) {
+  background-color: brown;
+  height: 180px;
+}
+
+.container > div:nth-child(6) {
+  height: 200px;
+}
+
+/* -------------GRID--------  */
+.grid-cont {
+  margin: 2rem 0;
+  background-color: gray;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  /* column-gap: 1rem;
+  row-gap: 4rem; */
+
+  gap: 2rem;
+  align-items: center;
+  justify-content: stretch;
+}
+.grid-cont div {
+  height: 200px;
+  width: 200px;
+  background-color: green;
+}
+
+.grid-cont div:nth-of-type(1) {
+  background-color: indigo;
+}
+.grid-cont div:nth-of-type(2) {
+  background-color: blue;
+  height: 300px;
+}
+.grid-cont div:nth-of-type(3) {
+  background-color: burlywood;
+}
+.grid-cont div:nth-of-type(4) {
+  background-color: yellow;
+}
+.grid-cont div:nth-of-type(5) {
+  background-color: lightseagreen;
+}
+.grid-cont div:nth-of-type(6) {
+  background-color: magenta;
+}
